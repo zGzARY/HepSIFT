@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="510.23622pt" height="184.251969pt" viewBox="0 0 510.23622 184.251969" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-15T08:12:47.932653</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 184.251969
+L 510.23622 184.251969
+L 510.23622 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.653543 121.889764
+L 114.23622 121.889764
+Q 119.055118 121.889764 119.055118 117.070866
+L 119.055118 67.181102
+Q 119.055118 62.362205 114.23622 62.362205
+L 7.653543 62.362205
+Q 2.834646 62.362205 2.834646 67.181102
+L 2.834646 117.070866
+Q 2.834646 121.889764 7.653543 121.889764
+z
+" clip-path="url(#p24e92fcc72)" style="fill: #eff3f6"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 146.551181 73.700787
+L 343.84252 73.700787
+Q 348.661417 73.700787 348.661417 68.88189
+L 348.661417 18.992126
+Q 348.661417 14.173228 343.84252 14.173228
+L 146.551181 14.173228
+Q 141.732283 14.173228 141.732283 18.992126
+L 141.732283 68.88189
+Q 141.732283 73.700787 146.551181 73.700787
+z
+" clip-path="url(#p24e92fcc72)" style="fill: #ebf3fc"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 146.551181 170.07874
+L 343.84252 170.07874
+Q 348.661417 170.07874 348.661417 165.259843
+L 348.661417 115.370079
+Q 348.661417 110.551181 343.84252 110.551181
+L 146.551181 110.551181
+Q 141.732283 110.551181 141.732283 115.370079
+L 141.732283 165.259843
+Q 141.732283 170.07874 146.551181 170.07874
+z
+" clip-path="url(#p24e92fcc72)" style="fill: #e4f4ed"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 376.15748 121.889764
+L 502.582677 121.889764
+Q 507.401575 121.889764 507.401575 117.070866
+L 507.401575 67.181102
+Q 507.401575 62.362205 502.582677 62.362205
+L 376.15748 62.362205
+Q 371.338583 62.362205 371.338583 67.181102
+L 371.338583 117.070866
+Q 371.338583 121.889764 376.15748 121.889764
+z
+" clip-path="url(#p24e92fcc72)" style="fill: #eff3f6"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 119.055118 92.125984
+L 130.393701 92.125984
+L 130.393701 43.937008
+" clip-path="url(#p24e92fcc72)" style="fill: none; stroke: #195da0; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 348.661417 43.937008
+L 360 43.937008
+L 360 92.125984
+" clip-path="url(#p24e92fcc72)" style="fill: none; stroke: #195da0; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 119.055118 92.125984
+L 130.393701 92.125984
+L 130.393701 140.314961
+" clip-path="url(#p24e92fcc72)" style="fill: none; stroke: #006959; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 348.661417 140.314961
+L 360 140.314961
+L 360 92.125984
+" clip-path="url(#p24e92fcc72)" style="fill: none; stroke: #006959; stroke-width: 0.8; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="11.338583" y="79.370079" transform="rotate(-0 11.338583 79.370079)">Native counts</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="11.338583" y="96.377953" transform="rotate(-0 11.338583 96.377953)">Cells × genes</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="11.338583" y="110.551181" transform="rotate(-0 11.338583 110.551181)">Unique Ensembl IDs</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #195da0" x="150.23622" y="31.181102" transform="rotate(-0 150.23622 31.181102)">Score   /   21,507 genes</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="150.23622" y="48.188976" transform="rotate(-0 150.23622 48.188976)">Mean of three logistic scores and</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="150.23622" y="62.362205" transform="rotate(-0 150.23622 62.362205)">CatBoost, weighted equally by group</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #006959" x="150.23622" y="127.559055" transform="rotate(-0 150.23622 127.559055)">Lineage rule   /   329 markers</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="150.23622" y="144.566929" transform="rotate(-0 150.23622 144.566929)">Veto only for a single strong immune,</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="150.23622" y="158.740158" transform="rotate(-0 150.23622 158.740158)">endothelial or stromal programme</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="379.84252" y="79.370079" transform="rotate(-0 379.84252 79.370079)">Positive call</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="379.84252" y="96.377953" transform="rotate(-0 379.84252 96.377953)">Logit above cutoff</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: start; fill: #20364a" x="379.84252" y="110.551181" transform="rotate(-0 379.84252 110.551181)">and no lineage veto</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 130.393701 43.937008
+Q 136.062992 43.937008 140.837856 43.937008
+" style="fill: none; stroke: #195da0; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 137.837856 42.437008
+L 140.837856 43.937008
+L 137.837856 45.437008
+z
+" style="fill: #195da0; stroke: #195da0; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 360 92.125984
+Q 365.669291 92.125984 370.444155 92.125984
+" style="fill: none; stroke: #195da0; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 367.444155 90.625984
+L 370.444155 92.125984
+L 367.444155 93.625984
+z
+" style="fill: #195da0; stroke: #195da0; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 130.393701 140.314961
+Q 136.062992 140.314961 140.837856 140.314961
+" style="fill: none; stroke: #006959; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 137.837856 138.814961
+L 140.837856 140.314961
+L 137.837856 141.814961
+z
+" style="fill: #006959; stroke: #006959; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 360 92.125984
+Q 365.669291 92.125984 370.444155 92.125984
+" style="fill: none; stroke: #006959; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 367.444155 90.625984
+L 370.444155 92.125984
+L 367.444155 93.625984
+z
+" style="fill: #006959; stroke: #006959; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', sans-serif; text-anchor: middle; fill: #20364a" x="245.19685" y="94.057547" transform="rotate(-0 245.19685 94.057547)">313 shared genes   +   16 extra markers</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', sans-serif; fill: #195da0" transform="translate(5.669291 152.406608)">Missing score genes</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', sans-serif; fill: #195da0" transform="translate(5.669291 161.574803)">or zero core total → NA</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', sans-serif; fill: #006959" transform="translate(374.173228 152.406608)">Incomplete marker set</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans', 'Arial', sans-serif; fill: #006959" transform="translate(374.173228 161.574803)">→ no veto</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p24e92fcc72">
+   <rect x="0" y="0" width="510.23622" height="184.251969"/>
+  </clipPath>
+ </defs>
+</svg>

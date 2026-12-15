@@ -1,0 +1,31 @@
+field_scope	quadrant_path	background_scope	cells	denominator
+Frozen field pool	A	A+C: hepatic-support proxy	813	237383
+Frozen field pool	A	B+D: hepatic support not established	0	237383
+Frozen field pool	A	Outside field scope	0	237383
+Frozen field pool	B	A+C: hepatic-support proxy	0	237383
+Frozen field pool	B	B+D: hepatic support not established	37482	237383
+Frozen field pool	B	Outside field scope	0	237383
+Frozen field pool	C	A+C: hepatic-support proxy	6579	237383
+Frozen field pool	C	B+D: hepatic support not established	0	237383
+Frozen field pool	C	Outside field scope	0	237383
+Frozen field pool	D	A+C: hepatic-support proxy	0	237383
+Frozen field pool	D	B+D: hepatic support not established	43231	237383
+Frozen field pool	D	Outside field scope	0	237383
+Frozen field pool	OUTSIDE	A+C: hepatic-support proxy	0	237383
+Frozen field pool	OUTSIDE	B+D: hepatic support not established	0	237383
+Frozen field pool	OUTSIDE	Outside field scope	0	237383
+Outside field scope	A	A+C: hepatic-support proxy	0	237383
+Outside field scope	A	B+D: hepatic support not established	0	237383
+Outside field scope	A	Outside field scope	0	237383
+Outside field scope	B	A+C: hepatic-support proxy	0	237383
+Outside field scope	B	B+D: hepatic support not established	0	237383
+Outside field scope	B	Outside field scope	0	237383
+Outside field scope	C	A+C: hepatic-support proxy	0	237383
+Outside field scope	C	B+D: hepatic support not established	0	237383
+Outside field scope	C	Outside field scope	0	237383
+Outside field scope	D	A+C: hepatic-support proxy	0	237383
+Outside field scope	D	B+D: hepatic support not established	0	237383
+Outside field scope	D	Outside field scope	0	237383
+Outside field scope	OUTSIDE	A+C: hepatic-support proxy	0	237383
+Outside field scope	OUTSIDE	B+D: hepatic support not established	0	237383
+Outside field scope	OUTSIDE	Outside field scope	149278	237383

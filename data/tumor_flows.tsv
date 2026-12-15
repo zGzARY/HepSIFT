@@ -1,0 +1,769 @@
+expression_supported_cell_type	tumor_candidate_pool_v0_1_status	fingerprint_evidence_summary	final_annotation_display	cells	denominator
+Hepatocyte-like	Epi support	LINKED	Malignant	8084	240765
+Hepatocyte-like	Epi support	LINKED	Unresolved: insufficient evidence	27	240765
+Hepatocyte-like	Epi support	LINKED	Conflict	6	240765
+Hepatocyte-like	Epi support	LINKED	Other cells: not selected	245	240765
+Hepatocyte-like	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Hepatocyte-like	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Hepatocyte-like	Epi support	CLONE_EXCLUDED	Other cells: not selected	827	240765
+Hepatocyte-like	Epi support	CONFLICT	Malignant	0	240765
+Hepatocyte-like	Epi support	CONFLICT	Unresolved: insufficient evidence	1895	240765
+Hepatocyte-like	Epi support	CONFLICT	Conflict	1	240765
+Hepatocyte-like	Epi support	CONFLICT	Other cells: not selected	2464	240765
+Hepatocyte-like	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Hepatocyte-like	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	17206	240765
+Hepatocyte-like	Epi support	NOT_EVALUABLE	Conflict	41	240765
+Hepatocyte-like	Epi support	NOT_EVALUABLE	Other cells: not selected	9408	240765
+Hepatocyte-like	Unresolved pool	LINKED	Malignant	47	240765
+Hepatocyte-like	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Unresolved pool	LINKED	Conflict	0	240765
+Hepatocyte-like	Unresolved pool	LINKED	Other cells: not selected	1	240765
+Hepatocyte-like	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Hepatocyte-like	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Hepatocyte-like	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	1	240765
+Hepatocyte-like	Unresolved pool	CONFLICT	Malignant	0	240765
+Hepatocyte-like	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	1	240765
+Hepatocyte-like	Unresolved pool	CONFLICT	Conflict	0	240765
+Hepatocyte-like	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Hepatocyte-like	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Hepatocyte-like	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	199	240765
+Hepatocyte-like	Unresolved pool	NOT_EVALUABLE	Conflict	5	240765
+Hepatocyte-like	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	205	240765
+Hepatocyte-like	Out of pool	LINKED	Malignant	0	240765
+Hepatocyte-like	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Out of pool	LINKED	Conflict	0	240765
+Hepatocyte-like	Out of pool	LINKED	Other cells: not selected	509	240765
+Hepatocyte-like	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Hepatocyte-like	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Hepatocyte-like	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Hepatocyte-like	Out of pool	CONFLICT	Malignant	0	240765
+Hepatocyte-like	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Out of pool	CONFLICT	Conflict	0	240765
+Hepatocyte-like	Out of pool	CONFLICT	Other cells: not selected	38	240765
+Hepatocyte-like	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Hepatocyte-like	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Hepatocyte-like	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Hepatocyte-like	Out of pool	NOT_EVALUABLE	Other cells: not selected	603	240765
+Biliary-like	Epi support	LINKED	Malignant	73	240765
+Biliary-like	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Epi support	LINKED	Conflict	11	240765
+Biliary-like	Epi support	LINKED	Other cells: not selected	1	240765
+Biliary-like	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Biliary-like	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Biliary-like	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Biliary-like	Epi support	CONFLICT	Malignant	0	240765
+Biliary-like	Epi support	CONFLICT	Unresolved: insufficient evidence	23	240765
+Biliary-like	Epi support	CONFLICT	Conflict	3	240765
+Biliary-like	Epi support	CONFLICT	Other cells: not selected	8	240765
+Biliary-like	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Biliary-like	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	124	240765
+Biliary-like	Epi support	NOT_EVALUABLE	Conflict	16	240765
+Biliary-like	Epi support	NOT_EVALUABLE	Other cells: not selected	44	240765
+Biliary-like	Unresolved pool	LINKED	Malignant	0	240765
+Biliary-like	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Unresolved pool	LINKED	Conflict	0	240765
+Biliary-like	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Biliary-like	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Biliary-like	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Biliary-like	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Biliary-like	Unresolved pool	CONFLICT	Malignant	0	240765
+Biliary-like	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Biliary-like	Unresolved pool	CONFLICT	Conflict	0	240765
+Biliary-like	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Biliary-like	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Biliary-like	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Biliary-like	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Biliary-like	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Biliary-like	Out of pool	LINKED	Malignant	0	240765
+Biliary-like	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Out of pool	LINKED	Conflict	0	240765
+Biliary-like	Out of pool	LINKED	Other cells: not selected	1	240765
+Biliary-like	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Biliary-like	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Biliary-like	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Biliary-like	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Biliary-like	Out of pool	CONFLICT	Malignant	0	240765
+Biliary-like	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Biliary-like	Out of pool	CONFLICT	Conflict	0	240765
+Biliary-like	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Biliary-like	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Biliary-like	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Biliary-like	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Biliary-like	Out of pool	NOT_EVALUABLE	Other cells: not selected	7	240765
+Endothelial	Epi support	LINKED	Malignant	0	240765
+Endothelial	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Endothelial	Epi support	LINKED	Conflict	0	240765
+Endothelial	Epi support	LINKED	Other cells: not selected	0	240765
+Endothelial	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Endothelial	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Endothelial	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Endothelial	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Endothelial	Epi support	CONFLICT	Malignant	0	240765
+Endothelial	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Endothelial	Epi support	CONFLICT	Conflict	0	240765
+Endothelial	Epi support	CONFLICT	Other cells: not selected	0	240765
+Endothelial	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Endothelial	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Endothelial	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Endothelial	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Endothelial	Unresolved pool	LINKED	Malignant	0	240765
+Endothelial	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Endothelial	Unresolved pool	LINKED	Conflict	0	240765
+Endothelial	Unresolved pool	LINKED	Other cells: not selected	1	240765
+Endothelial	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Endothelial	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Endothelial	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Endothelial	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	8	240765
+Endothelial	Unresolved pool	CONFLICT	Malignant	0	240765
+Endothelial	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Endothelial	Unresolved pool	CONFLICT	Conflict	0	240765
+Endothelial	Unresolved pool	CONFLICT	Other cells: not selected	3	240765
+Endothelial	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Endothelial	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	1	240765
+Endothelial	Unresolved pool	NOT_EVALUABLE	Conflict	7	240765
+Endothelial	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	82	240765
+Endothelial	Out of pool	LINKED	Malignant	0	240765
+Endothelial	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Endothelial	Out of pool	LINKED	Conflict	53	240765
+Endothelial	Out of pool	LINKED	Other cells: not selected	48	240765
+Endothelial	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Endothelial	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Endothelial	Out of pool	CLONE_EXCLUDED	Conflict	7	240765
+Endothelial	Out of pool	CLONE_EXCLUDED	Other cells: not selected	1548	240765
+Endothelial	Out of pool	CONFLICT	Malignant	0	240765
+Endothelial	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Endothelial	Out of pool	CONFLICT	Conflict	980	240765
+Endothelial	Out of pool	CONFLICT	Other cells: not selected	581	240765
+Endothelial	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Endothelial	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Endothelial	Out of pool	NOT_EVALUABLE	Conflict	1548	240765
+Endothelial	Out of pool	NOT_EVALUABLE	Other cells: not selected	6261	240765
+Stromal	Epi support	LINKED	Malignant	0	240765
+Stromal	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Stromal	Epi support	LINKED	Conflict	0	240765
+Stromal	Epi support	LINKED	Other cells: not selected	0	240765
+Stromal	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Stromal	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Stromal	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Stromal	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Stromal	Epi support	CONFLICT	Malignant	0	240765
+Stromal	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Stromal	Epi support	CONFLICT	Conflict	0	240765
+Stromal	Epi support	CONFLICT	Other cells: not selected	0	240765
+Stromal	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Stromal	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Stromal	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Stromal	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Stromal	Unresolved pool	LINKED	Malignant	0	240765
+Stromal	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Stromal	Unresolved pool	LINKED	Conflict	0	240765
+Stromal	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Stromal	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Stromal	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Stromal	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Stromal	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Stromal	Unresolved pool	CONFLICT	Malignant	0	240765
+Stromal	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Stromal	Unresolved pool	CONFLICT	Conflict	0	240765
+Stromal	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Stromal	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Stromal	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Stromal	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Stromal	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	7	240765
+Stromal	Out of pool	LINKED	Malignant	0	240765
+Stromal	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Stromal	Out of pool	LINKED	Conflict	172	240765
+Stromal	Out of pool	LINKED	Other cells: not selected	40	240765
+Stromal	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Stromal	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Stromal	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Stromal	Out of pool	CLONE_EXCLUDED	Other cells: not selected	303	240765
+Stromal	Out of pool	CONFLICT	Malignant	0	240765
+Stromal	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Stromal	Out of pool	CONFLICT	Conflict	866	240765
+Stromal	Out of pool	CONFLICT	Other cells: not selected	128	240765
+Stromal	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Stromal	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Stromal	Out of pool	NOT_EVALUABLE	Conflict	620	240765
+Stromal	Out of pool	NOT_EVALUABLE	Other cells: not selected	2018	240765
+Erythroid / other	Epi support	LINKED	Malignant	0	240765
+Erythroid / other	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Epi support	LINKED	Conflict	0	240765
+Erythroid / other	Epi support	LINKED	Other cells: not selected	0	240765
+Erythroid / other	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Erythroid / other	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Erythroid / other	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Erythroid / other	Epi support	CONFLICT	Malignant	0	240765
+Erythroid / other	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Epi support	CONFLICT	Conflict	0	240765
+Erythroid / other	Epi support	CONFLICT	Other cells: not selected	0	240765
+Erythroid / other	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Erythroid / other	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Erythroid / other	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Erythroid / other	Unresolved pool	LINKED	Malignant	0	240765
+Erythroid / other	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Unresolved pool	LINKED	Conflict	0	240765
+Erythroid / other	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Erythroid / other	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Erythroid / other	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Erythroid / other	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Erythroid / other	Unresolved pool	CONFLICT	Malignant	0	240765
+Erythroid / other	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Unresolved pool	CONFLICT	Conflict	0	240765
+Erythroid / other	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Erythroid / other	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Erythroid / other	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Erythroid / other	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Erythroid / other	Out of pool	LINKED	Malignant	0	240765
+Erythroid / other	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Out of pool	LINKED	Conflict	0	240765
+Erythroid / other	Out of pool	LINKED	Other cells: not selected	0	240765
+Erythroid / other	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Erythroid / other	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Erythroid / other	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Erythroid / other	Out of pool	CONFLICT	Malignant	0	240765
+Erythroid / other	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Out of pool	CONFLICT	Conflict	0	240765
+Erythroid / other	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Erythroid / other	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Erythroid / other	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Erythroid / other	Out of pool	NOT_EVALUABLE	Conflict	4	240765
+Erythroid / other	Out of pool	NOT_EVALUABLE	Other cells: not selected	55	240765
+T cells	Epi support	LINKED	Malignant	0	240765
+T cells	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+T cells	Epi support	LINKED	Conflict	0	240765
+T cells	Epi support	LINKED	Other cells: not selected	0	240765
+T cells	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+T cells	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+T cells	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+T cells	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+T cells	Epi support	CONFLICT	Malignant	0	240765
+T cells	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+T cells	Epi support	CONFLICT	Conflict	0	240765
+T cells	Epi support	CONFLICT	Other cells: not selected	0	240765
+T cells	Epi support	NOT_EVALUABLE	Malignant	0	240765
+T cells	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+T cells	Epi support	NOT_EVALUABLE	Conflict	0	240765
+T cells	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+T cells	Unresolved pool	LINKED	Malignant	0	240765
+T cells	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+T cells	Unresolved pool	LINKED	Conflict	0	240765
+T cells	Unresolved pool	LINKED	Other cells: not selected	0	240765
+T cells	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+T cells	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+T cells	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+T cells	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+T cells	Unresolved pool	CONFLICT	Malignant	0	240765
+T cells	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+T cells	Unresolved pool	CONFLICT	Conflict	0	240765
+T cells	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+T cells	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+T cells	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+T cells	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+T cells	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+T cells	Out of pool	LINKED	Malignant	0	240765
+T cells	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+T cells	Out of pool	LINKED	Conflict	146	240765
+T cells	Out of pool	LINKED	Other cells: not selected	70	240765
+T cells	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+T cells	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+T cells	Out of pool	CLONE_EXCLUDED	Conflict	176	240765
+T cells	Out of pool	CLONE_EXCLUDED	Other cells: not selected	1692	240765
+T cells	Out of pool	CONFLICT	Malignant	0	240765
+T cells	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+T cells	Out of pool	CONFLICT	Conflict	1487	240765
+T cells	Out of pool	CONFLICT	Other cells: not selected	557	240765
+T cells	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+T cells	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+T cells	Out of pool	NOT_EVALUABLE	Conflict	1976	240765
+T cells	Out of pool	NOT_EVALUABLE	Other cells: not selected	14334	240765
+B cells	Epi support	LINKED	Malignant	0	240765
+B cells	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+B cells	Epi support	LINKED	Conflict	0	240765
+B cells	Epi support	LINKED	Other cells: not selected	0	240765
+B cells	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+B cells	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+B cells	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+B cells	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+B cells	Epi support	CONFLICT	Malignant	0	240765
+B cells	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+B cells	Epi support	CONFLICT	Conflict	0	240765
+B cells	Epi support	CONFLICT	Other cells: not selected	0	240765
+B cells	Epi support	NOT_EVALUABLE	Malignant	0	240765
+B cells	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+B cells	Epi support	NOT_EVALUABLE	Conflict	0	240765
+B cells	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+B cells	Unresolved pool	LINKED	Malignant	0	240765
+B cells	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+B cells	Unresolved pool	LINKED	Conflict	0	240765
+B cells	Unresolved pool	LINKED	Other cells: not selected	0	240765
+B cells	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+B cells	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+B cells	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+B cells	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+B cells	Unresolved pool	CONFLICT	Malignant	0	240765
+B cells	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+B cells	Unresolved pool	CONFLICT	Conflict	0	240765
+B cells	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+B cells	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+B cells	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+B cells	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+B cells	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+B cells	Out of pool	LINKED	Malignant	0	240765
+B cells	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+B cells	Out of pool	LINKED	Conflict	15	240765
+B cells	Out of pool	LINKED	Other cells: not selected	6	240765
+B cells	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+B cells	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+B cells	Out of pool	CLONE_EXCLUDED	Conflict	3	240765
+B cells	Out of pool	CLONE_EXCLUDED	Other cells: not selected	177	240765
+B cells	Out of pool	CONFLICT	Malignant	0	240765
+B cells	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+B cells	Out of pool	CONFLICT	Conflict	74	240765
+B cells	Out of pool	CONFLICT	Other cells: not selected	52	240765
+B cells	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+B cells	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+B cells	Out of pool	NOT_EVALUABLE	Conflict	259	240765
+B cells	Out of pool	NOT_EVALUABLE	Other cells: not selected	2502	240765
+Plasma cells	Epi support	LINKED	Malignant	0	240765
+Plasma cells	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Epi support	LINKED	Conflict	0	240765
+Plasma cells	Epi support	LINKED	Other cells: not selected	0	240765
+Plasma cells	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Plasma cells	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Plasma cells	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Plasma cells	Epi support	CONFLICT	Malignant	0	240765
+Plasma cells	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Plasma cells	Epi support	CONFLICT	Conflict	0	240765
+Plasma cells	Epi support	CONFLICT	Other cells: not selected	0	240765
+Plasma cells	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Plasma cells	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Plasma cells	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Plasma cells	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Plasma cells	Unresolved pool	LINKED	Malignant	0	240765
+Plasma cells	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Unresolved pool	LINKED	Conflict	0	240765
+Plasma cells	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Plasma cells	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Plasma cells	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Plasma cells	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Plasma cells	Unresolved pool	CONFLICT	Malignant	0	240765
+Plasma cells	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Plasma cells	Unresolved pool	CONFLICT	Conflict	0	240765
+Plasma cells	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Plasma cells	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Plasma cells	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Plasma cells	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Plasma cells	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Plasma cells	Out of pool	LINKED	Malignant	0	240765
+Plasma cells	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Out of pool	LINKED	Conflict	0	240765
+Plasma cells	Out of pool	LINKED	Other cells: not selected	1	240765
+Plasma cells	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Plasma cells	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Plasma cells	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Plasma cells	Out of pool	CLONE_EXCLUDED	Other cells: not selected	50	240765
+Plasma cells	Out of pool	CONFLICT	Malignant	0	240765
+Plasma cells	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Plasma cells	Out of pool	CONFLICT	Conflict	24	240765
+Plasma cells	Out of pool	CONFLICT	Other cells: not selected	42	240765
+Plasma cells	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Plasma cells	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Plasma cells	Out of pool	NOT_EVALUABLE	Conflict	38	240765
+Plasma cells	Out of pool	NOT_EVALUABLE	Other cells: not selected	658	240765
+NK / ILC	Epi support	LINKED	Malignant	0	240765
+NK / ILC	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Epi support	LINKED	Conflict	0	240765
+NK / ILC	Epi support	LINKED	Other cells: not selected	0	240765
+NK / ILC	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+NK / ILC	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+NK / ILC	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+NK / ILC	Epi support	CONFLICT	Malignant	0	240765
+NK / ILC	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+NK / ILC	Epi support	CONFLICT	Conflict	0	240765
+NK / ILC	Epi support	CONFLICT	Other cells: not selected	0	240765
+NK / ILC	Epi support	NOT_EVALUABLE	Malignant	0	240765
+NK / ILC	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+NK / ILC	Epi support	NOT_EVALUABLE	Conflict	0	240765
+NK / ILC	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+NK / ILC	Unresolved pool	LINKED	Malignant	0	240765
+NK / ILC	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Unresolved pool	LINKED	Conflict	0	240765
+NK / ILC	Unresolved pool	LINKED	Other cells: not selected	0	240765
+NK / ILC	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+NK / ILC	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+NK / ILC	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+NK / ILC	Unresolved pool	CONFLICT	Malignant	0	240765
+NK / ILC	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+NK / ILC	Unresolved pool	CONFLICT	Conflict	0	240765
+NK / ILC	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+NK / ILC	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+NK / ILC	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+NK / ILC	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+NK / ILC	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+NK / ILC	Out of pool	LINKED	Malignant	0	240765
+NK / ILC	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Out of pool	LINKED	Conflict	7	240765
+NK / ILC	Out of pool	LINKED	Other cells: not selected	3	240765
+NK / ILC	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+NK / ILC	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+NK / ILC	Out of pool	CLONE_EXCLUDED	Conflict	9	240765
+NK / ILC	Out of pool	CLONE_EXCLUDED	Other cells: not selected	114	240765
+NK / ILC	Out of pool	CONFLICT	Malignant	0	240765
+NK / ILC	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+NK / ILC	Out of pool	CONFLICT	Conflict	32	240765
+NK / ILC	Out of pool	CONFLICT	Other cells: not selected	74	240765
+NK / ILC	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+NK / ILC	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+NK / ILC	Out of pool	NOT_EVALUABLE	Conflict	83	240765
+NK / ILC	Out of pool	NOT_EVALUABLE	Other cells: not selected	1243	240765
+Myeloid	Epi support	LINKED	Malignant	0	240765
+Myeloid	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Myeloid	Epi support	LINKED	Conflict	0	240765
+Myeloid	Epi support	LINKED	Other cells: not selected	0	240765
+Myeloid	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Myeloid	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Myeloid	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Myeloid	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Myeloid	Epi support	CONFLICT	Malignant	0	240765
+Myeloid	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Myeloid	Epi support	CONFLICT	Conflict	0	240765
+Myeloid	Epi support	CONFLICT	Other cells: not selected	0	240765
+Myeloid	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Myeloid	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Myeloid	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Myeloid	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Myeloid	Unresolved pool	LINKED	Malignant	0	240765
+Myeloid	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Myeloid	Unresolved pool	LINKED	Conflict	0	240765
+Myeloid	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Myeloid	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Myeloid	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Myeloid	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Myeloid	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Myeloid	Unresolved pool	CONFLICT	Malignant	0	240765
+Myeloid	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Myeloid	Unresolved pool	CONFLICT	Conflict	0	240765
+Myeloid	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Myeloid	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Myeloid	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Myeloid	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Myeloid	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Myeloid	Out of pool	LINKED	Malignant	0	240765
+Myeloid	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Myeloid	Out of pool	LINKED	Conflict	52	240765
+Myeloid	Out of pool	LINKED	Other cells: not selected	25	240765
+Myeloid	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Myeloid	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Myeloid	Out of pool	CLONE_EXCLUDED	Conflict	11	240765
+Myeloid	Out of pool	CLONE_EXCLUDED	Other cells: not selected	732	240765
+Myeloid	Out of pool	CONFLICT	Malignant	0	240765
+Myeloid	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Myeloid	Out of pool	CONFLICT	Conflict	250	240765
+Myeloid	Out of pool	CONFLICT	Other cells: not selected	172	240765
+Myeloid	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Myeloid	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Myeloid	Out of pool	NOT_EVALUABLE	Conflict	326	240765
+Myeloid	Out of pool	NOT_EVALUABLE	Other cells: not selected	2227	240765
+Immune: subtype mixed	Epi support	LINKED	Malignant	0	240765
+Immune: subtype mixed	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Epi support	LINKED	Conflict	0	240765
+Immune: subtype mixed	Epi support	LINKED	Other cells: not selected	0	240765
+Immune: subtype mixed	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype mixed	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Immune: subtype mixed	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Immune: subtype mixed	Epi support	CONFLICT	Malignant	0	240765
+Immune: subtype mixed	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Epi support	CONFLICT	Conflict	0	240765
+Immune: subtype mixed	Epi support	CONFLICT	Other cells: not selected	0	240765
+Immune: subtype mixed	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype mixed	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Immune: subtype mixed	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Immune: subtype mixed	Unresolved pool	LINKED	Malignant	0	240765
+Immune: subtype mixed	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Unresolved pool	LINKED	Conflict	0	240765
+Immune: subtype mixed	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Immune: subtype mixed	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype mixed	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Immune: subtype mixed	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Immune: subtype mixed	Unresolved pool	CONFLICT	Malignant	0	240765
+Immune: subtype mixed	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Unresolved pool	CONFLICT	Conflict	0	240765
+Immune: subtype mixed	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Immune: subtype mixed	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype mixed	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Unresolved pool	NOT_EVALUABLE	Conflict	0	240765
+Immune: subtype mixed	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Immune: subtype mixed	Out of pool	LINKED	Malignant	0	240765
+Immune: subtype mixed	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Out of pool	LINKED	Conflict	89	240765
+Immune: subtype mixed	Out of pool	LINKED	Other cells: not selected	27	240765
+Immune: subtype mixed	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype mixed	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Out of pool	CLONE_EXCLUDED	Conflict	66	240765
+Immune: subtype mixed	Out of pool	CLONE_EXCLUDED	Other cells: not selected	1417	240765
+Immune: subtype mixed	Out of pool	CONFLICT	Malignant	0	240765
+Immune: subtype mixed	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Out of pool	CONFLICT	Conflict	948	240765
+Immune: subtype mixed	Out of pool	CONFLICT	Other cells: not selected	405	240765
+Immune: subtype mixed	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype mixed	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Immune: subtype mixed	Out of pool	NOT_EVALUABLE	Conflict	1130	240765
+Immune: subtype mixed	Out of pool	NOT_EVALUABLE	Other cells: not selected	9283	240765
+Immune: subtype unassigned	Epi support	LINKED	Malignant	0	240765
+Immune: subtype unassigned	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Epi support	LINKED	Conflict	0	240765
+Immune: subtype unassigned	Epi support	LINKED	Other cells: not selected	0	240765
+Immune: subtype unassigned	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype unassigned	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Immune: subtype unassigned	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Immune: subtype unassigned	Epi support	CONFLICT	Malignant	0	240765
+Immune: subtype unassigned	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Epi support	CONFLICT	Conflict	0	240765
+Immune: subtype unassigned	Epi support	CONFLICT	Other cells: not selected	0	240765
+Immune: subtype unassigned	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype unassigned	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Immune: subtype unassigned	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Immune: subtype unassigned	Unresolved pool	LINKED	Malignant	2	240765
+Immune: subtype unassigned	Unresolved pool	LINKED	Unresolved: insufficient evidence	2	240765
+Immune: subtype unassigned	Unresolved pool	LINKED	Conflict	2	240765
+Immune: subtype unassigned	Unresolved pool	LINKED	Other cells: not selected	7	240765
+Immune: subtype unassigned	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype unassigned	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Immune: subtype unassigned	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	74	240765
+Immune: subtype unassigned	Unresolved pool	CONFLICT	Malignant	0	240765
+Immune: subtype unassigned	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	11	240765
+Immune: subtype unassigned	Unresolved pool	CONFLICT	Conflict	13	240765
+Immune: subtype unassigned	Unresolved pool	CONFLICT	Other cells: not selected	39	240765
+Immune: subtype unassigned	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype unassigned	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	59	240765
+Immune: subtype unassigned	Unresolved pool	NOT_EVALUABLE	Conflict	58	240765
+Immune: subtype unassigned	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	1190	240765
+Immune: subtype unassigned	Out of pool	LINKED	Malignant	0	240765
+Immune: subtype unassigned	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Out of pool	LINKED	Conflict	266	240765
+Immune: subtype unassigned	Out of pool	LINKED	Other cells: not selected	176	240765
+Immune: subtype unassigned	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Immune: subtype unassigned	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Out of pool	CLONE_EXCLUDED	Conflict	56	240765
+Immune: subtype unassigned	Out of pool	CLONE_EXCLUDED	Other cells: not selected	923	240765
+Immune: subtype unassigned	Out of pool	CONFLICT	Malignant	0	240765
+Immune: subtype unassigned	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Out of pool	CONFLICT	Conflict	468	240765
+Immune: subtype unassigned	Out of pool	CONFLICT	Other cells: not selected	371	240765
+Immune: subtype unassigned	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Immune: subtype unassigned	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Immune: subtype unassigned	Out of pool	NOT_EVALUABLE	Conflict	2668	240765
+Immune: subtype unassigned	Out of pool	NOT_EVALUABLE	Other cells: not selected	16198	240765
+Mixed lineage	Epi support	LINKED	Malignant	0	240765
+Mixed lineage	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Epi support	LINKED	Conflict	0	240765
+Mixed lineage	Epi support	LINKED	Other cells: not selected	0	240765
+Mixed lineage	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Mixed lineage	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Mixed lineage	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Mixed lineage	Epi support	CONFLICT	Malignant	0	240765
+Mixed lineage	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Epi support	CONFLICT	Conflict	0	240765
+Mixed lineage	Epi support	CONFLICT	Other cells: not selected	0	240765
+Mixed lineage	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Mixed lineage	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Mixed lineage	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Mixed lineage	Unresolved pool	LINKED	Malignant	14000	240765
+Mixed lineage	Unresolved pool	LINKED	Unresolved: insufficient evidence	124	240765
+Mixed lineage	Unresolved pool	LINKED	Conflict	1075	240765
+Mixed lineage	Unresolved pool	LINKED	Other cells: not selected	821	240765
+Mixed lineage	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Mixed lineage	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Unresolved pool	CLONE_EXCLUDED	Conflict	786	240765
+Mixed lineage	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	28652	240765
+Mixed lineage	Unresolved pool	CONFLICT	Malignant	0	240765
+Mixed lineage	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	3069	240765
+Mixed lineage	Unresolved pool	CONFLICT	Conflict	3850	240765
+Mixed lineage	Unresolved pool	CONFLICT	Other cells: not selected	8952	240765
+Mixed lineage	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Mixed lineage	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	6709	240765
+Mixed lineage	Unresolved pool	NOT_EVALUABLE	Conflict	3436	240765
+Mixed lineage	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	43155	240765
+Mixed lineage	Out of pool	LINKED	Malignant	0	240765
+Mixed lineage	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Out of pool	LINKED	Conflict	0	240765
+Mixed lineage	Out of pool	LINKED	Other cells: not selected	0	240765
+Mixed lineage	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Mixed lineage	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Mixed lineage	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Mixed lineage	Out of pool	CONFLICT	Malignant	0	240765
+Mixed lineage	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Out of pool	CONFLICT	Conflict	0	240765
+Mixed lineage	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Mixed lineage	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Mixed lineage	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Mixed lineage	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Mixed lineage	Out of pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Epi support	LINKED	Malignant	0	240765
+Epithelial: subtype unresolved	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Epi support	LINKED	Conflict	0	240765
+Epithelial: subtype unresolved	Epi support	LINKED	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Epithelial: subtype unresolved	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Epithelial: subtype unresolved	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Epi support	CONFLICT	Malignant	0	240765
+Epithelial: subtype unresolved	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Epi support	CONFLICT	Conflict	0	240765
+Epithelial: subtype unresolved	Epi support	CONFLICT	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Epithelial: subtype unresolved	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Epithelial: subtype unresolved	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Unresolved pool	LINKED	Malignant	168	240765
+Epithelial: subtype unresolved	Unresolved pool	LINKED	Unresolved: insufficient evidence	8	240765
+Epithelial: subtype unresolved	Unresolved pool	LINKED	Conflict	7	240765
+Epithelial: subtype unresolved	Unresolved pool	LINKED	Other cells: not selected	15	240765
+Epithelial: subtype unresolved	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Epithelial: subtype unresolved	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Unresolved pool	CLONE_EXCLUDED	Conflict	1	240765
+Epithelial: subtype unresolved	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	30	240765
+Epithelial: subtype unresolved	Unresolved pool	CONFLICT	Malignant	0	240765
+Epithelial: subtype unresolved	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	24	240765
+Epithelial: subtype unresolved	Unresolved pool	CONFLICT	Conflict	2	240765
+Epithelial: subtype unresolved	Unresolved pool	CONFLICT	Other cells: not selected	15	240765
+Epithelial: subtype unresolved	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Epithelial: subtype unresolved	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	682	240765
+Epithelial: subtype unresolved	Unresolved pool	NOT_EVALUABLE	Conflict	52	240765
+Epithelial: subtype unresolved	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	940	240765
+Epithelial: subtype unresolved	Out of pool	LINKED	Malignant	0	240765
+Epithelial: subtype unresolved	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Out of pool	LINKED	Conflict	0	240765
+Epithelial: subtype unresolved	Out of pool	LINKED	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Epithelial: subtype unresolved	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Epithelial: subtype unresolved	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Out of pool	CONFLICT	Malignant	0	240765
+Epithelial: subtype unresolved	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Out of pool	CONFLICT	Conflict	0	240765
+Epithelial: subtype unresolved	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Epithelial: subtype unresolved	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Epithelial: subtype unresolved	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Epithelial: subtype unresolved	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Epithelial: subtype unresolved	Out of pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Lineage evidence conflict	Epi support	LINKED	Malignant	0	240765
+Lineage evidence conflict	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Epi support	LINKED	Conflict	0	240765
+Lineage evidence conflict	Epi support	LINKED	Other cells: not selected	0	240765
+Lineage evidence conflict	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Lineage evidence conflict	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Lineage evidence conflict	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Lineage evidence conflict	Epi support	CONFLICT	Malignant	0	240765
+Lineage evidence conflict	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Epi support	CONFLICT	Conflict	0	240765
+Lineage evidence conflict	Epi support	CONFLICT	Other cells: not selected	0	240765
+Lineage evidence conflict	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Lineage evidence conflict	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Lineage evidence conflict	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Lineage evidence conflict	Unresolved pool	LINKED	Malignant	19	240765
+Lineage evidence conflict	Unresolved pool	LINKED	Unresolved: insufficient evidence	3	240765
+Lineage evidence conflict	Unresolved pool	LINKED	Conflict	2	240765
+Lineage evidence conflict	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Lineage evidence conflict	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Lineage evidence conflict	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Lineage evidence conflict	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Lineage evidence conflict	Unresolved pool	CONFLICT	Malignant	0	240765
+Lineage evidence conflict	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	3	240765
+Lineage evidence conflict	Unresolved pool	CONFLICT	Conflict	1	240765
+Lineage evidence conflict	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Lineage evidence conflict	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Lineage evidence conflict	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	170	240765
+Lineage evidence conflict	Unresolved pool	NOT_EVALUABLE	Conflict	167	240765
+Lineage evidence conflict	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	632	240765
+Lineage evidence conflict	Out of pool	LINKED	Malignant	0	240765
+Lineage evidence conflict	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Out of pool	LINKED	Conflict	0	240765
+Lineage evidence conflict	Out of pool	LINKED	Other cells: not selected	0	240765
+Lineage evidence conflict	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Lineage evidence conflict	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Lineage evidence conflict	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Lineage evidence conflict	Out of pool	CONFLICT	Malignant	0	240765
+Lineage evidence conflict	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Out of pool	CONFLICT	Conflict	0	240765
+Lineage evidence conflict	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Lineage evidence conflict	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Lineage evidence conflict	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Lineage evidence conflict	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Lineage evidence conflict	Out of pool	NOT_EVALUABLE	Other cells: not selected	0	240765
+Lineage unresolved	Epi support	LINKED	Malignant	0	240765
+Lineage unresolved	Epi support	LINKED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Epi support	LINKED	Conflict	0	240765
+Lineage unresolved	Epi support	LINKED	Other cells: not selected	0	240765
+Lineage unresolved	Epi support	CLONE_EXCLUDED	Malignant	0	240765
+Lineage unresolved	Epi support	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Epi support	CLONE_EXCLUDED	Conflict	0	240765
+Lineage unresolved	Epi support	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Lineage unresolved	Epi support	CONFLICT	Malignant	0	240765
+Lineage unresolved	Epi support	CONFLICT	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Epi support	CONFLICT	Conflict	0	240765
+Lineage unresolved	Epi support	CONFLICT	Other cells: not selected	0	240765
+Lineage unresolved	Epi support	NOT_EVALUABLE	Malignant	0	240765
+Lineage unresolved	Epi support	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Epi support	NOT_EVALUABLE	Conflict	0	240765
+Lineage unresolved	Epi support	NOT_EVALUABLE	Other cells: not selected	0	240765
+Lineage unresolved	Unresolved pool	LINKED	Malignant	0	240765
+Lineage unresolved	Unresolved pool	LINKED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Unresolved pool	LINKED	Conflict	1	240765
+Lineage unresolved	Unresolved pool	LINKED	Other cells: not selected	0	240765
+Lineage unresolved	Unresolved pool	CLONE_EXCLUDED	Malignant	0	240765
+Lineage unresolved	Unresolved pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Unresolved pool	CLONE_EXCLUDED	Conflict	0	240765
+Lineage unresolved	Unresolved pool	CLONE_EXCLUDED	Other cells: not selected	4	240765
+Lineage unresolved	Unresolved pool	CONFLICT	Malignant	0	240765
+Lineage unresolved	Unresolved pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Unresolved pool	CONFLICT	Conflict	0	240765
+Lineage unresolved	Unresolved pool	CONFLICT	Other cells: not selected	0	240765
+Lineage unresolved	Unresolved pool	NOT_EVALUABLE	Malignant	0	240765
+Lineage unresolved	Unresolved pool	NOT_EVALUABLE	Unresolved: insufficient evidence	1	240765
+Lineage unresolved	Unresolved pool	NOT_EVALUABLE	Conflict	7	240765
+Lineage unresolved	Unresolved pool	NOT_EVALUABLE	Other cells: not selected	70	240765
+Lineage unresolved	Out of pool	LINKED	Malignant	0	240765
+Lineage unresolved	Out of pool	LINKED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Out of pool	LINKED	Conflict	0	240765
+Lineage unresolved	Out of pool	LINKED	Other cells: not selected	0	240765
+Lineage unresolved	Out of pool	CLONE_EXCLUDED	Malignant	0	240765
+Lineage unresolved	Out of pool	CLONE_EXCLUDED	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Out of pool	CLONE_EXCLUDED	Conflict	0	240765
+Lineage unresolved	Out of pool	CLONE_EXCLUDED	Other cells: not selected	0	240765
+Lineage unresolved	Out of pool	CONFLICT	Malignant	0	240765
+Lineage unresolved	Out of pool	CONFLICT	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Out of pool	CONFLICT	Conflict	0	240765
+Lineage unresolved	Out of pool	CONFLICT	Other cells: not selected	0	240765
+Lineage unresolved	Out of pool	NOT_EVALUABLE	Malignant	0	240765
+Lineage unresolved	Out of pool	NOT_EVALUABLE	Unresolved: insufficient evidence	0	240765
+Lineage unresolved	Out of pool	NOT_EVALUABLE	Conflict	0	240765
+Lineage unresolved	Out of pool	NOT_EVALUABLE	Other cells: not selected	0	240765

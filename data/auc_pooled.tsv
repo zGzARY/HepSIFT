@@ -1,0 +1,4 @@
+task	method	score_column	n_positive_reference	n_negative_reference	AUROC	distinct_scores	pooled
+c_all	MEAN2	MEAN2_logit	10397	24255	0.99102224653826065	34652	True
+c_hep	MEAN2	MEAN2_logit	4000	24255	0.98837427334570194	28255	True
+c_mixed	MEAN2	MEAN2_logit	6320	24255	0.994210432926527	30575	True

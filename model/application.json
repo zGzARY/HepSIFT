@@ -1,0 +1,13 @@
+{
+  "version": "DEV16_ISOLATION_V0_1",
+  "application_cut": 0.5288629687008226,
+  "model_status": "NOT_PROMOTED",
+  "gate": "FIXED_C_STRONG_ONLY",
+  "comparison": ">",
+  "source_sha256": {
+    "models/final16_bundle.joblib": "93eff1a3b4fc7b261b64be92e316baf53cd4085c300d8a45715cbc3732af6f54",
+    "contracts/application.json": "08998cd942b0a03d50b22679a104455169a48b8210825ff6a97faff408ef419f",
+    "config/C_original_reference.json": "e730e1eb3014ca7397501cc2d506de25f497ff5d4f24d163100c7b60d7d09f37",
+    "contracts/genes.npy": "09d603467dbe1fd9c6948316ada7ee47b2d335df602186da443dedc79fa20574"
+  }
+}

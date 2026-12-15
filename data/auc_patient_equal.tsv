@@ -1,0 +1,4 @@
+task	method	patient_equal_AUROC	n_patients
+c_all	MEAN2	0.99457999808934905	5
+c_hep	MEAN2	0.99172879039425188	5
+c_mixed	MEAN2	0.99658436731725608	5
