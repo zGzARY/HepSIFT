@@ -28,12 +28,12 @@ def node(x, y, w, title, first, second, bg, fg):
 
 
 node(1, 22, 41, "Native counts", "Cells × genes", "Unique Ensembl IDs", "#EFF3F6", ink)
-node(50, 39, 73, f"Score   /   {len(core):,} genes",
-     "Mean of three logistic scores and", "CatBoost, weighted equally by group", "#EBF3FC", blue)
+node(50, 39, 73, f"Window ensemble   /   {len(core):,} genes",
+     "93 windows + 65 other features", "Mean margin across 16 frozen fits", "#EBF3FC", blue)
 node(50, 5, 73, f"Lineage rule   /   {len(panel)} markers",
      "Veto only for a single strong immune,",
      "endothelial or stromal programme", "#E4F4ED", green)
-node(131, 22, 48, "Positive call", "Logit above cutoff", "and no lineage veto", "#EFF3F6", ink)
+node(131, 22, 48, "Positive call", "Mean margin > 0", "and no lineage veto", "#EFF3F6", ink)
 for y, colour in [(49.5, blue), (15.5, green)]:
     for x1, x2, a, b in [(42, 50, 32.5, y), (123, 131, y, 32.5)]:
         mid = (x1 + x2) / 2
@@ -47,5 +47,7 @@ ax.text(132, 8, "Incomplete marker set\n→ no veto", color=green, fontsize=7, l
 fig.canvas.draw()
 if __name__ == "__main__":
     fig.savefig(folder / "workflow.pdf")
-    fig.savefig(folder / "workflow.svg")
+    svg = folder / "workflow.svg"
+    fig.savefig(svg)
+    svg.write_text("".join(line.rstrip() + "\n" for line in svg.read_text().splitlines()))
     fig.savefig(folder / "workflow.png", dpi=300)

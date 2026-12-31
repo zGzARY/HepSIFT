@@ -7,15 +7,30 @@ The tables are tab-separated. Gzip files can be read directly with pandas. Use `
 | [cohorts.tsv](cohorts.tsv) | One study per row. Across 22 pairs, 478,148 cells include 22,393 malignant references. The adjacent hepatic pool has 7,392 cells before qualification and 7,179 after. |
 | [tumor_flows.tsv](tumor_flows.tsv) and [adjacent_flows.tsv](adjacent_flows.tsv) | Counts by evidence state for 240,765 tumour and 237,383 adjacent cells. A and C have hepatic support. Fingerprint exclusion is supported for A and uncertain for C. B and D lack hepatic support. |
 | [reference_expression.tsv.gz](reference_expression.tsv.gz) | One row per scoring gene. For each development class, the number of cells with nonzero counts and the unweighted cell mean of log1p(counts per 10,000) over all 11,996 malignant or 6,069 adjacent reference cells. These descriptive means do not use model fitting weights. |
-| [development_cv.tsv](development_cv.tsv) | Core classifier against qualified adjacent hepatic references. LOPO holds out a patient, SOURCE holds out a study. AUROC uses 12 patients with both classes. Detection uses fold-specific core thresholds. |
-| [development_scores.tsv.gz](development_scores.tsv.gz) and [development_calibration.tsv](development_calibration.tsv) | Leave-one-patient-out logits for all 51,578 eligible tumour cells and 21 calibration summaries. The same predictions were used for cutoff selection and assessment. Of these cells, 14,701 lacked complete marker coverage. |
-| [GSE282701_scores.tsv.gz](GSE282701_scores.tsv.gz) | All 137,357 application cells. The final call is the strict threshold result with lineage vetoes removed. |
-| [application.tsv](application.tsv) | Counts and rates before and after lineage exclusion for GSE282701 and GSE65364. Strata overlap. Empty strata have no rate. |
-| [auc_pooled.tsv](auc_pooled.tsv) and [auc_patient_equal.tsv](auc_patient_equal.tsv) | GSE282701 pre-veto logit AUROCs against other-lineage tumour cells. Tasks c_all, c_hep and c_mixed use all, hepatocyte-like and mixed-lineage malignant references, respectively. |
+| [development_scores.tsv.gz](development_scores.tsv.gz) | Held-out window margins and calls for all 57,647 DEV16 evaluation cells. Each patient was scored only by the fit trained on the other 15 patients. |
+| [development_calibration.tsv](development_calibration.tsv) | Sixteen leave-one-patient-out summaries across eight strata, with and without the lineage veto at the fixed zero cutoff. |
+| [development_cv.tsv](development_cv.tsv) | Nested leave-one-dataset-out results for 25 configurations on DEV16 and four held-out studies. These 125 aggregate rows describe a separate experiment. |
+| [GSE282701_scores.tsv.gz](GSE282701_scores.tsv.gz) | All 137,357 application cells scored by the frozen 16-fold ensemble. |
+| [application.tsv](application.tsv) | Counts and rates for GSE282701 and GSE65364, with and without the lineage veto. Strata overlap. Empty strata have no rate. |
+| [auc_pooled.tsv](auc_pooled.tsv) and [auc_patient_equal.tsv](auc_patient_equal.tsv) | GSE282701 pre-veto AUROCs against other-lineage tumour cells. Tasks c_all, c_hep and c_mixed use all, hepatocyte-like and mixed-lineage malignant references, respectively. |
 
-**Field definitions.** M denotes a malignant reference. BG denotes the qualified adjacent hepatic background. KNOWN_OTHER denotes other-lineage cells. The flags `hep_supported_M` and `mixed_supported_M` identify subsets of `supported_M`. Q_FP and Q_CONTEXT denote adjacent cells with fingerprint or clonal context support. These populations have uncertain malignant status. `qualified_AC` marks qualified adjacent hepatic references independently of the evaluation group.
+## Frozen model tables
 
-**Operating points.** MEAN2 is the internal name for the HepSIFT score. Native means threshold alone. In the classifier tables, C denotes the lineage rule, separate from adjacent quadrant C. The development configurations compare the ungated cutoff, the application cutoff without the rule, and the application cutoff with the rule. `C_veto` records whether the lineage rule excludes the cell, regardless of the logit. In the summary, `n_applied_veto` counts veto flags when the rule is enabled. Calculate lost positives by subtracting the two positive counts. Patient-equal rates average nonempty patient strata. Pooled rates divide total positives by total cells in the stratum.
+`supported_M` denotes a malignant reference. The Hep and Mixed flags identify two subsets. `KNOWN_OTHER` denotes other-lineage cells. `qualified_AC` marks qualified adjacent hepatic references independently of the evaluation group. Q_FP and Q_CONTEXT mark adjacent cells with fingerprint or clonal context support.
+
+`window_logit` is the continuous raw margin. A native call requires a margin strictly above zero. The `plus_C` configuration also requires no lineage veto. `C_veto` is independent of the score and `positive` is the final decision. In the application summary, `n_applied_veto` counts veto flags when the rule is enabled. Compare the two positive counts to measure how many calls changed.
+
+Rates in the frozen model tables are fractions. Patient-equal rates average patients with nonempty strata. Pooled rates divide total positives by the number of cells in the group. The configuration labels `native` and `plus_C` refer to the classifier rule. Adjacent quadrant C is a separate annotation.
+
+## Nested cross-dataset comparison
+
+Only [development_cv.tsv](development_cv.tsv) uses percentages for rates and AUROC. Each row identifies a source study or the overall DEV16 summary. The study-level experiment refits models without the held-out study.
+
+- `github_cv` uses the original recipe calibrated within the training folds. `github_cut` applies the original published threshold to the same scores as a sensitivity check.
+- `ref_window` uses the historical four-depth window training recipe. The other `ref_` rows are corresponding fixed controls. `d_` uses default parameters and a full-depth final classifier.
+- `t_` denotes fold-specific tuning. The suffixes `core`, `window`, `equal`, `multi_win`, `multi_eq`, `reconcile`, `mean_disagree` and `vote7` follow the eight tuned strategies in the [model comparison](../README.md#model-development-and-selection). `selector` allows the inner folds to choose the strategy as well.
+- `All`, `Hep`, `Mixed`, `FPR`, `AC` and lineage rates are patient means. The suffixes `_n`, `_N` and `_pooled` denote calls, denominators and pooled rates. `_plus` and `_minus` count gains and losses relative to `github_cv`.
+- `worst` is the minimum of the three recall measures across the included studies. `excess` sums target violations in percentage points. Precision, specificity and F1 pool malignant and other-lineage tumour references. Adjacent calls are tabulated separately. Continuous-score metrics are blank for discrete voting or review rules.
 
 ## Source studies
 
