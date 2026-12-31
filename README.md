@@ -12,6 +12,25 @@ The new architecture combines **chromosome windows** with a **stacked ensemble**
 
 ### Performance improvements
 
+#### [LOPO · Leave one patient out](data/development_calibration.tsv)
+
+| Metric | [v0.1.0](https://github.com/zGzARY/HepSIFT/blob/v0.1.0/data/development_calibration.tsv) | Frozen window | Change |
+| --- | ---: | ---: | ---: |
+| Overall recall | 93.70% | **97.31%** | +3.61 pp |
+| Hep recall | 93.29% | **96.64%** | +3.35 pp |
+| Mixed recall | 94.67% | **97.09%** | +2.42 pp |
+| Other-lineage false-positive rate | 1.799% | **1.549%** | −0.250 pp |
+| False positives | 734 | **588** | −19.9% |
+| False negatives | 433 | **258** | −40.4% |
+| Positive calls in qualified adjacent references | 14 | 14 | 0% |
+| Precision | 94.03% | **95.23%** | +1.20 pp |
+| Specificity | 98.15% | **98.51%** | +0.37 pp |
+| F1 score | 95.20% | **96.52%** | +1.33 pp |
+| AUROC (pooled) | 0.9900 | **0.9957** | +0.0058 |
+| Lowest recall across cohorts and groups | 91.60% | **93.46%** | +1.86 pp |
+
+#### [Nested LODO · Leave one dataset out](data/development_cv.tsv)
+
 We compared the window model with the [v0.1.0 recipe](https://github.com/zGzARY/HepSIFT/tree/v0.1.0) at full sequencing depth. The released Final16 weights had seen all 16 development patients. For this comparison, we used the original experts fitted without each held-out study and calibrated the original decision threshold within each training fold.
 
 | Metric | v0.1.0 recipe | Window + Optuna | Change |
@@ -26,7 +45,7 @@ We compared the window model with the [v0.1.0 recipe](https://github.com/zGzARY/
 | Precision | 94.83% | **96.01%** | +1.19 pp |
 | Specificity | 98.49% | **98.78%** | +0.29 pp |
 | F1 score | 92.98% | **96.45%** | +3.48 pp |
-| AUROC | 0.9719 | **0.9936** | +0.0217 |
+| AUROC (patient mean) | 0.9719 | **0.9936** | +0.0217 |
 | Lowest recall across cohorts and groups | 69.46% | **92.01%** | +22.55 pp |
 
 Recall and false-positive rates (FPR) give each patient with eligible cells equal weight. Precision, specificity and F1 pool tumour reference cells. AUROC uses continuous scores before the lineage veto. Changes use unrounded values. The unit pp denotes percentage points.
